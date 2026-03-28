@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#2A3F5A"/>
+      <stop offset="100%" stop-color="#0D1E2E"/>
+    </radialGradient>
+    <radialGradient id="ghostFill" cx="38%" cy="28%" r="70%">
+      <stop offset="0%"   stop-color="#FFFFFF"/>
+      <stop offset="60%"  stop-color="#EAF4FF"/>
+      <stop offset="100%" stop-color="#BEDBF5"/>
+    </radialGradient>
+    <radialGradient id="glassFill" cx="35%" cy="30%" r="65%">
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.38)"/>
+      <stop offset="100%" stop-color="rgba(180,210,240,0.08)"/>
+    </radialGradient>
+    <filter id="ghostGlow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="0" stdDeviation="20"
+                    flood-color="#88BBFF" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="190" fill="url(#bg)"/>
+
+  <!-- Ghost body -->
+  <g filter="url(#ghostGlow)">
+    <path d="
+      M 295,462
+      C 294,308 358,228 492,224
+      C 626,228 690,308 689,462
+      L 689,765
+      C 681,848 563,848 555,765
+      C 547,848 429,848 421,765
+      C 413,848 295,848 295,765
+      Z
+    " fill="url(#ghostFill)" stroke="#9BBCD5" stroke-width="5"/>
+  </g>
+
+  <!-- Eyes -->
+  <ellipse cx="418" cy="480" rx="48" ry="56" fill="#12243A"/>
+  <ellipse cx="566" cy="480" rx="48" ry="56" fill="#12243A"/>
+  <ellipse cx="434" cy="462" rx="17" ry="21" fill="white"/>
+  <ellipse cx="582" cy="462" rx="17" ry="21" fill="white"/>
+  <circle  cx="428" cy="482" r="14" fill="#07101C"/>
+  <circle  cx="576" cy="482" r="14" fill="#07101C"/>
+
+  <!-- Smile -->
+  <path d="M 434,552 Q 492,590 550,552"
+        stroke="#12243A" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Ghost arm reaching for magnifying glass -->
+  <path d="M 689,594 C 718,580 748,572 766,582"
+        stroke="#BEDBF5" stroke-width="26" fill="none" stroke-linecap="round"/>
+  <path d="M 689,594 C 718,580 748,572 766,582"
+        stroke="#E2F0FC" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+  <!-- Magnifying glass handle -->
+  <line x1="808" y1="664" x2="896" y2="770"
+        stroke="#3E2008" stroke-width="36" stroke-linecap="round"/>
+  <line x1="808" y1="664" x2="896" y2="770"
+        stroke="#7A4A26" stroke-width="24" stroke-linecap="round"/>
+  <line x1="805" y1="661" x2="893" y2="767"
+        stroke="#A8703E" stroke-width="9"  stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Magnifying glass ring -->
+  <circle cx="750" cy="592" r="118" fill="none" stroke="#606060" stroke-width="36"/>
+  <circle cx="750" cy="592" r="118" fill="none" stroke="#C4C4C4" stroke-width="24"/>
+  <circle cx="750" cy="592" r="118" fill="none" stroke="#EEEEEE" stroke-width="10"/>
+
+  <!-- Magnifying glass lens -->
+  <circle cx="750" cy="592" r="82"  fill="url(#glassFill)"/>
+  <circle cx="750" cy="592" r="82"  fill="none" stroke="#A8BCCE" stroke-width="2"/>
+
+  <!-- Lens reflections -->
+  <path d="M 714,538 Q 727,514 752,525"
+        stroke="white" stroke-width="12" fill="none"
+        stroke-linecap="round" opacity="0.85"/>
+  <path d="M 703,560 Q 712,542 730,546"
+        stroke="white" stroke-width="6"  fill="none"
+        stroke-linecap="round" opacity="0.50"/>
+
+  <!-- Hat: back visor -->
+  <path d="M 354,292 C 298,274 236,266 228,280 C 237,300 302,304 354,298 Z"
+        fill="#6A5016" stroke="#48360E" stroke-width="3"/>
+
+  <!-- Hat: crown -->
+  <path d="
+    M 328,290
+    C 322,178 380,90 492,84
+    C 604,90 662,178 656,290
+    Z
+  " fill="#C4901A" stroke="#886410" stroke-width="5"/>
+
+  <!-- Plaid horizontal lines -->
+  <g stroke="#9E7610" stroke-width="3" fill="none" opacity="0.65">
+    <path d="M 346,266 Q 492,260 638,266"/>
+    <path d="M 341,240 Q 492,234 643,240"/>
+    <path d="M 343,214 Q 492,208 641,214"/>
+    <path d="M 353,188 Q 492,182 631,188"/>
+    <path d="M 369,163 Q 492,158 615,163"/>
+    <path d="M 392,139 Q 492,135 592,139"/>
+    <path d="M 418,116 Q 492,112 566,116"/>
+  </g>
+  <!-- Plaid vertical lines -->
+  <g stroke="#9E7610" stroke-width="2" fill="none" opacity="0.35">
+    <path d="M 378,290 L 352,92"/>
+    <path d="M 420,290 L 406,84"/>
+    <path d="M 462,290 L 459,84"/>
+    <path d="M 492,290 L 492,84"/>
+    <path d="M 522,290 L 525,84"/>
+    <path d="M 564,290 L 578,84"/>
+    <path d="M 606,290 L 632,92"/>
+  </g>
+
+  <!-- Hatband -->
+  <path d="M 328,290 Q 492,281 656,290 Q 492,303 328,290 Z"
+        fill="#3A2606" opacity="0.78"/>
+  <path d="M 330,288 Q 492,280 654,288"
+        stroke="#785010" stroke-width="3" fill="none" opacity="0.6"/>
+
+  <!-- Hat: front visor -->
+  <path d="M 630,292 C 686,274 748,266 756,280 C 747,300 682,304 630,298 Z"
+        fill="#6A5016" stroke="#48360E" stroke-width="3"/>
+
+  <!-- Hat knot (top) -->
+  <path d="M 473,88 C 458,68 438,62 450,82"
+        stroke="#48360E" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M 511,88 C 526,68 546,62 534,82"
+        stroke="#48360E" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="492" cy="88" r="15" fill="#3A2606" stroke="#281804" stroke-width="2"/>
+
+</svg>

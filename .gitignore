@@ -1,0 +1,5 @@
+.build/
+GhistxUI.app
+.DS_Store
+*.xcuserstate
+.swiftpm/
